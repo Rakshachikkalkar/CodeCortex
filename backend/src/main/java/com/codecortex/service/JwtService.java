@@ -1,4 +1,4 @@
-package com.moucodebrain.service;
+package com.codecortex.service;
 
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;

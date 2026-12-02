@@ -1,4 +1,4 @@
-package com.moucodebrain.controller;
+package com.codecortex.controller;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

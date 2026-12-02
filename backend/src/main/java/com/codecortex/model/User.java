@@ -1,4 +1,4 @@
-package com.moucodebrain.model;
+package com.codecortex.model;
 
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.index.Indexed;

@@ -1,10 +1,10 @@
-package com.moucodebrain.controller;
+package com.codecortex.controller;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import com.moucodebrain.service.JwtService;
-import com.moucodebrain.model.User;
-import com.moucodebrain.repository.UserRepository;
+import com.codecortex.service.JwtService;
+import com.codecortex.model.User;
+import com.codecortex.repository.UserRepository;
 
 @RestController
 @RequestMapping("/api/auth")

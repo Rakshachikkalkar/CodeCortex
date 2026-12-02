@@ -1,4 +1,4 @@
-package com.moucodebrain.controller;
+package com.codecortex.controller;
 
 public class ConnectRepoRequest {
     private String repoUrl;

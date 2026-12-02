@@ -1,8 +1,8 @@
-package com.moucodebrain.service;
+package com.codecortex.service;
 
-import com.moucodebrain.model.IndexingStatus;
-import com.moucodebrain.model.Repository;
-import com.moucodebrain.repository.RepositoryRepository;
+import com.codecortex.model.IndexingStatus;
+import com.codecortex.model.Repository;
+import com.codecortex.repository.RepositoryRepository;
 import org.springframework.scheduling.annotation.Async;
 import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestTemplate;

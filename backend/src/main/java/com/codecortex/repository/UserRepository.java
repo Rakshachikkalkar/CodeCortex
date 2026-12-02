@@ -1,6 +1,6 @@
-package com.moucodebrain.repository;
+package com.codecortex.repository;
 
-import com.moucodebrain.model.User;
+import com.codecortex.model.User;
 import org.springframework.data.mongodb.repository.MongoRepository;
 import org.springframework.stereotype.Repository;
 import java.util.Optional;

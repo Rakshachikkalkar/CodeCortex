@@ -1,6 +1,6 @@
-package com.moucodebrain.repository;
+package com.codecortex.repository;
 
-import com.moucodebrain.model.Repository;
+import com.codecortex.model.Repository;
 import org.springframework.data.mongodb.repository.MongoRepository;
 
 import java.util.List;

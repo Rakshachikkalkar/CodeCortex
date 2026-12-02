@@ -1,11 +1,11 @@
-package com.moucodebrain.controller;
+package com.codecortex.controller;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import com.moucodebrain.model.User;
-import com.moucodebrain.repository.UserRepository;
-import com.moucodebrain.service.GitHubService;
-import com.moucodebrain.service.JwtService;
+import com.codecortex.model.User;
+import com.codecortex.repository.UserRepository;
+import com.codecortex.service.GitHubService;
+import com.codecortex.service.JwtService;
 import java.util.Optional;
 
 @RestController
