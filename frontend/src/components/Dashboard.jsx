@@ -239,7 +239,7 @@ const Dashboard = () => {
                             <Code2 className="w-6 h-6 text-white" />
                         </div>
                         <h1 className="text-xl font-bold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-gray-900 to-gray-600 dark:from-white dark:to-gray-400">
-                            MouCodeBrain
+                            CodeCortex
                         </h1>
                     </div>
 

@@ -1,6 +1,6 @@
 {
-    "name": "moucodebrain-vscode",
-    "displayName": "MouCodeBrain",
+    "name": "codecortex-vscode",
+    "displayName": "CodeCortex",
     "description": "Chat with your codebase directly from VS Code",
     "version": "1.0.0",
     "engines": {
@@ -14,14 +14,14 @@
     "contributes": {
         "commands": [
             {
-                "command": "moucodebrain.ask",
-                "title": "Ask MouCodeBrain"
+                "command": "codecortex.ask",
+                "title": "Ask CodeCortex"
             }
         ],
         "menus": {
             "editor/context": [
                 {
-                    "command": "moucodebrain.ask",
+                    "command": "codecortex.ask",
                     "group": "navigation"
                 }
             ]

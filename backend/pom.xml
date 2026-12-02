@@ -7,10 +7,10 @@
         <version>3.1.5</version>
     </parent>
     
-    <groupId>com.moucodebrain</groupId>
+    <groupId>com.codecortex</groupId>
     <artifactId>backend</artifactId>
     <version>1.0.0</version>
-    <name>MouCodeBrain Backend</name>
+    <name>CodeCortex Backend</name>
     
     <properties>
         <java.version>17</java.version>

@@ -14,7 +14,7 @@ from .vector_store import VectorStore
 from .llm_integration import LLMProcessor
 from .github_fetcher import fetch_repo_files, parse_github_url
 
-app = FastAPI(title="MouCodeBrain AI Engine")
+app = FastAPI(title="CodeCortex AI Engine")
 
 app.add_middleware(
     CORSMiddleware,

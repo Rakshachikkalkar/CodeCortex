@@ -1,6 +1,6 @@
-## 🧠 MouCodeBrain — AI-Powered Codebase Intelligence
+## 🧠 CodeCortex — AI-Powered Codebase Intelligence
 
-**MouCodeBrain** is a high-performance, full-stack intelligence platform that allows developers to interact with their entire codebase using natural language. Built with a modern microservices architecture, it leverages Large Language Models (LLMs) and Vector Search to provide deep insights into complex projects.
+**CodeCortex** is a high-performance, full-stack intelligence platform that allows developers to interact with their entire codebase using natural language. Built with a modern microservices architecture, it leverages Large Language Models (LLMs) and Vector Search to provide deep insights into complex projects.
 
 ---
 
@@ -34,8 +34,8 @@
 ### Deployment (All Services with Docker)
 1. **Clone & Enter**:
    ```bash
-   git clone https://github.com/mouuuryan/MouCodeBrain.git
-   cd MouDevBrain
+   git clone https://github.com/Rakshachikkalkar/CodeCortex.git
+   cd CodeCortex
    ```
 
 2. **Configure Environment**:
@@ -74,4 +74,4 @@ We welcome contributions! Please feel free to submit a Pull Request or open an i
 
 ---
 
-*Developed with love by [mouuuryan](https://github.com/moouuuurya)*
+*Developed with love — CodeCortex*

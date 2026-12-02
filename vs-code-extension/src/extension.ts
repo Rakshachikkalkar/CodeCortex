@@ -2,9 +2,9 @@ import * as vscode from 'vscode';
 import axios from 'axios';
 
 export function activate(context: vscode.ExtensionContext) {
-    console.log('MouCodeBrain extension is now active!');
+    console.log('CodeCortex extension is now active!');
 
-    const disposable = vscode.commands.registerCommand('moucodebrain.ask', async () => {
+    const disposable = vscode.commands.registerCommand('codecortex.ask', async () => {
         const editor = vscode.window.activeTextEditor;
 
         if (!editor) {
@@ -17,7 +17,7 @@ export function activate(context: vscode.ExtensionContext) {
 
         // Get user's question
         const question = await vscode.window.showInputBox({
-            prompt: 'Ask MouCodeBrain about this code',
+            prompt: 'Ask CodeCortex about this code',
             placeHolder: 'e.g., What does this function do?'
         });
 
@@ -28,7 +28,7 @@ export function activate(context: vscode.ExtensionContext) {
         // Show progress indicator
         vscode.window.withProgress({
             location: vscode.ProgressLocation.Notification,
-            title: "MouCodeBrain is analyzing...",
+            title: "CodeCortex is analyzing...",
             cancellable: false
         }, async (progress) => {
             try {
@@ -50,8 +50,8 @@ export function activate(context: vscode.ExtensionContext) {
 
                 // Show response in a new panel
                 const panel = vscode.window.createWebviewPanel(
-                    'moucodebrain-response',
-                    'MouCodeBrain Response',
+                    'codecortex-response',
+                    'CodeCortex Response',
                     vscode.ViewColumn.Beside,
                     {}
                 );
@@ -59,7 +59,7 @@ export function activate(context: vscode.ExtensionContext) {
                 panel.webview.html = getWebviewContent(response.data.response);
 
             } catch (error) {
-                vscode.window.showErrorMessage('Failed to get response from MouCodeBrain');
+                vscode.window.showErrorMessage('Failed to get response from CodeCortex');
                 console.error(error);
             }
         });

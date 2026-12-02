@@ -116,7 +116,7 @@ const Signup = () => {
                     <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-neon-purple/20 to-neon-blue/20 flex items-center justify-center backdrop-blur-md border border-neon-purple/30 shadow-neon-purple">
                         <Code2 className="w-7 h-7 text-neon-purple" />
                     </div>
-                    <span className="text-white text-2xl font-bold tracking-tight">MouCodeBrain</span>
+                    <span className="text-white text-2xl font-bold tracking-tight">CodeCortex</span>
                 </div>
 
                 {/* Hero Content */}
@@ -161,7 +161,7 @@ const Signup = () => {
                         <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-neon-purple/80 to-neon-blue/80 flex items-center justify-center mb-4 shadow-neon-purple border border-neon-purple/50">
                             <Code2 className="w-7 h-7 text-white" />
                         </div>
-                        <h1 className="text-2xl font-bold text-white tracking-tight">MouCodeBrain</h1>
+                        <h1 className="text-2xl font-bold text-white tracking-tight">CodeCortex</h1>
                     </div>
 
                     <div className="mb-8 text-center lg:text-left">
